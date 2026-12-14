@@ -29,8 +29,7 @@ the same software versions give identical files.
 
 * Included: source code, tests, documentation, a synthetic-data generator and the reproducibility manifest.
 * Not included: patient-level expression, clinical or outcome data, and the model file of the primary NILOU configuration.
-  The checksum of that file is recorded so that a copy obtained later can be verified:
-  `375de0fcb57b7982d7990e81997f46db727292b3c2ca4e6e658431982f45965b`.
+  The software checks the identity of the primary model before scoring.
   `nilou predict` refuses a model with a different checksum unless `--allow-custom-model` or `--expected-sha256` is given, so
   that scores from a model you trained yourself are never presented as the primary NILOU model.
 * `nilou train` run on the six development cohorts reproduces the arrays of that model to numerical precision (largest absolute
@@ -96,5 +95,4 @@ panel genes is an error.
 
 ## Citation and licence
 
-See `CITATION.cff`. No repository address or DOI exists yet. No licence has been granted: it will be set by the authors and
-the University of Aveiro when the code is released, and the files stay unlicensed until then.
+See `CITATION.cff` for the software citation. The companion archive contains aggregate inputs and plotting scripts for selected figures: [Zenodo](https://doi.org/10.5281/zenodo.25200802). The code is publicly accessible; no additional reuse licence is granted.
