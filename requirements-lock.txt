@@ -1,0 +1,7 @@
+# Runtime packages of the clean environment (Python 3.12.10) in which the nilou tests passed.
+# Install with: python -m pip install -r requirements-lock.txt
+numpy==2.5.5
+pandas==3.1.2
+python-dateutil==4.0.0
+scipy==1.18.1
+tzdata==2026.6

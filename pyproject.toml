@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nilou"
+version = "1.0.0"
+description = "NILOU (Network-Informed Learning and Optimisation Under Uncertainty): cross-cohort survival model for head and neck squamous cell carcinoma. Research software, not validated for clinical use."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [
+    { name = "Mohit Batra" },
+    { name = "Rui Vitorino" },
+]
+keywords = ["survival analysis", "head and neck squamous cell carcinoma", "gene expression", "partial EMT", "multi-cohort learning"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Science/Research",
+    "Programming Language :: Python :: 3",
+    "Topic :: Scientific/Engineering :: Bio-Informatics",
+]
+dependencies = [
+    "numpy>=1.26",
+    "scipy>=1.11",
+    "pandas>=2.1",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=8"]
+crosscheck = ["lifelines>=0.28"]          # optional: lets the test suite compare concordance functions with lifelines
+
+[project.scripts]
+nilou = "nilou.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

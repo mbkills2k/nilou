@@ -1,0 +1,13 @@
+# Runtime packages plus pytest, as in the clean environment (Python 3.12.10) in which the nilou tests passed.
+# colorama is needed by pytest on Windows only. Install with: python -m pip install -r requirements-test-lock.txt
+colorama==0.4.6
+iniconfig==2.3.1
+numpy==2.5.5
+packaging==26.4
+pandas==3.1.2
+pluggy==1.7.0
+Pygments==2.21.0
+pytest==9.2.0
+python-dateutil==4.0.0
+scipy==1.18.1
+tzdata==2026.6

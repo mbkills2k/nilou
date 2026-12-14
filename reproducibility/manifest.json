@@ -1,0 +1,358 @@
+{
+  "package": {
+    "name": "nilou",
+    "version": "1.0.0",
+    "command": "nilou",
+    "python_requires": ">=3.10"
+  },
+  "versions": {
+    "input_contract": "nilou-input/1",
+    "model_format": "nilou-model/1",
+    "readable_legacy_model_format": "legacy/1"
+  },
+  "primary_model": {
+    "sha256": "375de0fcb57b7982d7990e81997f46db727292b3c2ca4e6e658431982f45965b",
+    "size_bytes": 55798,
+    "distributed_with_package": false,
+    "use": "nilou predict accepts only a model file with this checksum unless --expected-sha256 or --allow-custom-model is given"
+  },
+  "seeds": {
+    "bootstrap_default": 20261213,
+    "synthetic_data_default": 7,
+    "model_fitting": "no random component"
+  },
+  "environment_of_record": {
+    "python": "3.12.10",
+    "operating_system": "Windows 11 (64-bit)",
+    "install": "non-editable, from the staged package",
+    "runtime_packages": {
+      "numpy": "2.5.5",
+      "pandas": "3.1.2",
+      "python-dateutil": "4.0.0",
+      "scipy": "1.18.1",
+      "tzdata": "2026.6"
+    },
+    "test_packages": {
+      "colorama": "0.4.6",
+      "iniconfig": "2.3.1",
+      "numpy": "2.5.5",
+      "packaging": "26.4",
+      "pandas": "3.1.2",
+      "pluggy": "1.7.0",
+      "Pygments": "2.21.0",
+      "pytest": "9.2.0",
+      "python-dateutil": "4.0.0",
+      "scipy": "1.18.1",
+      "tzdata": "2026.6"
+    }
+  },
+  "tests": {
+    "collected": 94,
+    "results": [
+      {
+        "environment": "pinned environment (requirements-test-lock.txt)",
+        "passed": 93,
+        "skipped": 1
+      },
+      {
+        "environment": "pinned versions with lifelines 0.30.3 added (pandas 3.1.2)",
+        "passed": 94,
+        "skipped": 0
+      },
+      {
+        "environment": "numpy 2.5.4, pandas 2.3.3, scipy 1.18.1 with lifelines 0.30.3",
+        "passed": 94,
+        "skipped": 0
+      }
+    ],
+    "skipped_test": "cross-check of the concordance functions against lifelines (optional extra \"crosscheck\")"
+  },
+  "synthetic_run": {
+    "command": "python examples/run_synthetic_example.py",
+    "runs": 2,
+    "identical_files_between_runs": true,
+    "n_files": 21,
+    "valid_for": "the NumPy, SciPy and pandas versions of the pinned environment; other versions can differ in the last digits",
+    "sha256": {
+      "data/clinical.tsv": "61780441e3a26a3af001328369e25ed609a8bddb007bf76bb9f9abdf8c6482ac",
+      "data/expression.tsv": "a408ffa5f798d94f034297040019939609bfdab4fe186cad0181c773069deb29",
+      "data/outcomes.tsv": "0063015c134197f6a8c3243ed485a30e9fe8a7bb40d159995d6e63bf53fc5945",
+      "model/model.card.json": "46e3ac48a0a5c52eec7d1b5a56801833baafef900d1cc2648fd422cb30637115",
+      "model/model.npz": "4660574bc58360463dc46182732094146f5b20f3a9284d73ff88bd4c81e93e3c",
+      "out/benchmark/benchmark_report.json": "92c014d93ba305300eccfd412af0df4fc20c46f622efb5f3a364b8846040904f",
+      "out/benchmark/cohort_metrics.tsv": "8d5f174c933c3c3af9b20e7c41761a5deb879eaf0d5f43afccaf2d80328fdd35",
+      "out/benchmark/oof_predictions.tsv": "2e2fb0c0873e84fdcab8921e4bef53d17c129a0371b365eebc6733576e2d7faf",
+      "out/benchmark/paired_contrasts.tsv": "760d3ec32b3c8095b584d5480605787003c961f773536250ab9f5bea9c7e6a5a",
+      "out/benchmark/study_equal_metrics.tsv": "6a2c4dd12c25233ff75014a0daa63cae18f3a99051f601e0e352cdf0042c6464",
+      "out/evaluation/evaluation_report.json": "0e87235d9b20939c04f66470768cf673933368a5ae16b4d8273074c4f42ddccb",
+      "out/evaluation/metrics.tsv": "afe369ec0c25552da2f8424cf6ec78080109e8f9bac2ad0012377b7ad0c036df",
+      "out/evaluation/paired_differences.tsv": "05a350b9c4e759c7967eee018daa0003e6476feee59a2fb19699bcb918140f0c",
+      "out/predictions.tsv": "f1bf795d8d94da0b7621e3ddc6b514ee53425e5b1399bfc035b4d8d809aa13a2",
+      "out/predictions.tsv.meta.json": "fc95cb8aadd3797281f3a9658324b3d70946d6cd52b8a5a94219db4063f9423a",
+      "out/survival.tsv": "e6f735d63f7a973ba159482a9a54152e616d62cee5dfd500fb8ca13b42954504",
+      "out/validate.json": "631067ab54e415f22d76e45b53195da2dada4b21a2c4980a43bfa3e205be3b87",
+      "preprocessed/clinical.tsv": "9f2fe2462dfec3e760cf8bdedb4c9d47d79482f3b3c81b5e5c11cc14a630bd01",
+      "preprocessed/expression.tsv": "3bf7bc418a90088ed0f34e29a04d17bbd1ef1dc88844a72182042c041d2847cd",
+      "preprocessed/outcomes.tsv": "afb7f69fb065ba90935d12dd6dad0448b13495d78a683c198186bb484df756b5",
+      "preprocessed/preprocess_report.json": "9f756022217cc847c1b2273d4da230373737dd4f0af6ba7ec13930c7db39fe8a"
+    }
+  },
+  "development_resource_checks": {
+    "performed_by": "the authors",
+    "patients": 1137,
+    "deaths": 468,
+    "repeatable_from_package": false,
+    "reason": "the development tables are not distributed",
+    "largest_absolute_difference": [
+      {
+        "check": "p-EMT score and fibroblast proxy against those used in the manuscript",
+        "value": "5e-16 and 0"
+      },
+      {
+        "check": "gene lists of a model trained by nilou train against the primary model",
+        "value": "identical"
+      },
+      {
+        "check": "gene weights, design coefficients and baseline hazard against the primary model",
+        "value": "3e-10"
+      },
+      {
+        "check": "affine calibration constants and score intercept",
+        "value": "1e-10"
+      },
+      {
+        "check": "out-of-fold NILOU linear predictor and survival probabilities against the manuscript predictions",
+        "value": "2e-10 and 8e-11"
+      },
+      {
+        "check": "out-of-fold clinical + biology baseline and clinical-only scores",
+        "value": "2e-12 and 0"
+      },
+      {
+        "check": "per-cohort development metrics from the manuscript predictions against the manuscript table",
+        "value": "6e-16"
+      },
+      {
+        "check": "study-equal integrated Brier score and Uno concordance from the package out-of-fold run",
+        "value": "6e-13 and 1e-16"
+      }
+    ]
+  },
+  "not_replayed_with_this_tool": [
+    "annotation sensitivity analysis (Supplementary Table S21): produced by the authors' own refits",
+    "external evaluations: the patient-level external tables are not distributed"
+  ],
+  "contents": {
+    "patient_level_data_included": false,
+    "synthetic_data_only": true,
+    "model_weights_included": false,
+    "licence": "none selected; no licence is granted until the authors and the University of Aveiro set one"
+  },
+  "files": {
+    "line_endings": "LF",
+    "hashed_after_final_edit": true,
+    "manifest_itself_excluded": true,
+    "list": [
+      {
+        "path": "CITATION.cff",
+        "bytes": 1359,
+        "sha256": "d989100c9ea8a223f94d5a9890e4075c33f4aab4c503454cdb85f6b5e1d16ccf"
+      },
+      {
+        "path": "docs/COMMAND_REFERENCE.md",
+        "bytes": 6211,
+        "sha256": "aa4d979589d42a771bd682b20fd2767ebfec640e7568e767ef65fbb333106bf8"
+      },
+      {
+        "path": "docs/DATA_PROVENANCE.md",
+        "bytes": 3683,
+        "sha256": "393c788489498ce2b0a5e75712e0a20defeddffc3d98249c66953295d359bd89"
+      },
+      {
+        "path": "docs/INPUT_CONTRACT.md",
+        "bytes": 4078,
+        "sha256": "737ecf0091c437dd7bfecbdf757a73dc10574a78f22d39442f920b13c3de40c8"
+      },
+      {
+        "path": "docs/LIMITS.md",
+        "bytes": 4306,
+        "sha256": "ce4aadbcb229406231305cb6b0b139167113a6d5121788cb8ea16c4c32467c09"
+      },
+      {
+        "path": "docs/MODEL_DEFINITION.md",
+        "bytes": 7072,
+        "sha256": "19dcc59d7837a2985d723e670c938e5725f92dc285f5b5468c5b9c06324b5c5c"
+      },
+      {
+        "path": "docs/REPRODUCIBILITY.md",
+        "bytes": 7443,
+        "sha256": "c38e4634d763fea6602de762319f2eecc13f1b708bd56e8a93ca8142b52a21c9"
+      },
+      {
+        "path": "examples/run_synthetic_example.py",
+        "bytes": 4076,
+        "sha256": "cbec9e1a2e852cfb2dcbcd168afd56af4c7f95e1bacd9df7ecb2b91d52f6dcf5"
+      },
+      {
+        "path": "pyproject.toml",
+        "bytes": 1201,
+        "sha256": "2762a44a4f05a484a2c3a556b80917c894c7171fc11cc16a8c09a69d0b58262c"
+      },
+      {
+        "path": "README.md",
+        "bytes": 6860,
+        "sha256": "7b8b29553a2cbc890687884afb5c96c7c93a57a6b1226795915eb3c11d52b72d"
+      },
+      {
+        "path": "requirements-lock.txt",
+        "bytes": 236,
+        "sha256": "6d91307e2edc4ba61143432d4d78529323204df3e5a88f63cf6e50dbf6ea7a4a"
+      },
+      {
+        "path": "requirements-test-lock.txt",
+        "bytes": 397,
+        "sha256": "702371b899b2b9963c120e269409f134b36c70954f1168fbed847f247a80c0c1"
+      },
+      {
+        "path": "src/nilou/__init__.py",
+        "bytes": 580,
+        "sha256": "3178aafbf533174a2670907a2ab5998f3b9d937649824a275dffa54e9797e6a5"
+      },
+      {
+        "path": "src/nilou/__main__.py",
+        "bytes": 52,
+        "sha256": "13a1a5b340cdcfc1902b62be90e508c7c71886000d5bf087e7854aadf09fb35e"
+      },
+      {
+        "path": "src/nilou/benchmark.py",
+        "bytes": 4247,
+        "sha256": "ea3d8825481ee309812f9166807610cfafad59c3e53a24c5963564db901daf69"
+      },
+      {
+        "path": "src/nilou/cli.py",
+        "bytes": 26821,
+        "sha256": "640d542b153e9b49bbe1857111e72b70635552b410c819cf1dcec235cf85dd8c"
+      },
+      {
+        "path": "src/nilou/contract.py",
+        "bytes": 11778,
+        "sha256": "614dd2558efad6355fccc4f589c02bbc7351a2b0b5277d4ffdd44f6054f5dad2"
+      },
+      {
+        "path": "src/nilou/cox.py",
+        "bytes": 5112,
+        "sha256": "d30f306c579ae18652ef415e6cc3bf3ab3626e057f7f2b507baba27587650101"
+      },
+      {
+        "path": "src/nilou/design.py",
+        "bytes": 2166,
+        "sha256": "12dd70097f488bb19544c9f58e383dce3cd9d896d53620850881d3a9977aeb73"
+      },
+      {
+        "path": "src/nilou/errors.py",
+        "bytes": 631,
+        "sha256": "d91d43d4c98c9954ef4b0d5bf2c36baaa83c4b07b668457d4dbdfa2d9a79f228"
+      },
+      {
+        "path": "src/nilou/evaluate.py",
+        "bytes": 3564,
+        "sha256": "e213e18c5f8d84a082b85e6f7bf7cff4d6374ca5939c5435184d079dfa24d330"
+      },
+      {
+        "path": "src/nilou/metrics.py",
+        "bytes": 4248,
+        "sha256": "683d38505fccb204b5212787c3f3ad7cf00c9d35df709d0c7f923ff89c6cc94d"
+      },
+      {
+        "path": "src/nilou/modelio.py",
+        "bytes": 6080,
+        "sha256": "868f17088748ffa14b4c7162c955aa3c531eb6f99e964bf809c12b27cfb8a0ea"
+      },
+      {
+        "path": "src/nilou/predict.py",
+        "bytes": 4284,
+        "sha256": "498723047c4370a4bbd201062d882fe18d4f8bfcb912d61cb08f6b5b19b076c4"
+      },
+      {
+        "path": "src/nilou/programmes.py",
+        "bytes": 1635,
+        "sha256": "c98fd6e86499b6b899388eb276b9fd7cd646d209ca5c03565df7ed63b9d463f4"
+      },
+      {
+        "path": "src/nilou/rankops.py",
+        "bytes": 1648,
+        "sha256": "7fe427ee4ae288f1e011705f4a7fa9311c403aa00d73b8504a5ec55b78767d54"
+      },
+      {
+        "path": "src/nilou/spectral.py",
+        "bytes": 2703,
+        "sha256": "d93e2fe9d78b78b87e1e5aadb75b55f26cee4c303bb9e3cfb3ec8eabe040e119"
+      },
+      {
+        "path": "src/nilou/stats.py",
+        "bytes": 6637,
+        "sha256": "66403e84fb169d170e2689a54ead8cba1f04fc3b9665ae149b80176ca4c7a140"
+      },
+      {
+        "path": "src/nilou/synthetic.py",
+        "bytes": 4688,
+        "sha256": "7659be472b434388acaeb0355ea353e0492d0b9428db95f0ee7242cd5181f3e7"
+      },
+      {
+        "path": "src/nilou/train.py",
+        "bytes": 13787,
+        "sha256": "0425c15621d0cf6fdce8d2b59cbe88cebfa00ae96fe9ec0134f1cafa5d02ef1b"
+      },
+      {
+        "path": "tests/conftest.py",
+        "bytes": 2131,
+        "sha256": "a742133e23227e4f8a3afe6351a450ae5ab0e9ed21c72ebb4d155068a39a14c6"
+      },
+      {
+        "path": "tests/reference_scorer.py",
+        "bytes": 2287,
+        "sha256": "15326a942af2ed695ddb3cb46f6892e1e2f975093e233aed501c8979b8e5b7eb"
+      },
+      {
+        "path": "tests/test_cli.py",
+        "bytes": 12152,
+        "sha256": "e1f288503bca5752728c16df7747a0baac8d89a7fa83254710837b47caa79805"
+      },
+      {
+        "path": "tests/test_contract.py",
+        "bytes": 5515,
+        "sha256": "5a73d0e85e1b4ee4a630a023791015a08bfa80d281c13c41aba171720a3d0e35"
+      },
+      {
+        "path": "tests/test_metrics_and_stats.py",
+        "bytes": 9622,
+        "sha256": "de42b6141fae22f4db07e88863e4469b871d3bcf042cc77b517499665530775c"
+      },
+      {
+        "path": "tests/test_modelio.py",
+        "bytes": 4797,
+        "sha256": "272f307c8f324c0bdc4c630c92846101c3c0d4863dfd7cb34038e54f34b51730"
+      },
+      {
+        "path": "tests/test_rankops_and_programmes.py",
+        "bytes": 1991,
+        "sha256": "8b94d16ceaf47c728d11d93c895157b79d43560ae4cc9a2803135e36d174832d"
+      },
+      {
+        "path": "tests/test_scoring.py",
+        "bytes": 4240,
+        "sha256": "935f1410e024b646be4d918c071d7ec1ff4c732db22ecd48e7417263eb03c854"
+      },
+      {
+        "path": "tests/test_synthetic.py",
+        "bytes": 1598,
+        "sha256": "fbb16e6dd62d5db628227d3dba170ee75d1edcdb32a80636a2c11acafc285959"
+      },
+      {
+        "path": "tests/test_train_and_benchmark.py",
+        "bytes": 7132,
+        "sha256": "b226a18cf2f6c300c57ae1672823dc352d66715853915d80dce52c075f2c94b6"
+      }
+    ]
+  }
+}
